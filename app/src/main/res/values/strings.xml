@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">pro0421</string>
+
+    <string name="btn_animal">동물 선택 (대화상자)</string>
+    <string name="btn_fruit">과일 선택 (컨텍스트 메뉴)</string>
+    <string name="btn_end">선택 종료</string>
+
+    <string name="dialog_animal_title">동물을 선택하세요</string>
+    <string name="menu_fruit_title">과일을 선택하세요</string>
+
+    <string-array name="animals">
+        <item>강아지</item>
+        <item>고양이</item>
+        <item>토끼</item>
+    </string-array>
+
+    <string-array name="fruits">
+        <item>사과</item>
+        <item>바나나</item>
+        <item>포도</item>
+    </string-array>
+</resources>

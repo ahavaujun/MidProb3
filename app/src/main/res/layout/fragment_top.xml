@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/btn_animal"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_gray_button"
+        android:stateListAnimator="@null"
+        android:text="@string/btn_animal"
+        android:textAllCaps="false"
+        android:textColor="#222222"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/btn_fruit"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_gray_button"
+        android:stateListAnimator="@null"
+        android:text="@string/btn_fruit"
+        android:textAllCaps="false"
+        android:textColor="#222222"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/btn_end"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_red_button"
+        android:stateListAnimator="@null"
+        android:text="@string/btn_end"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+
+</LinearLayout>
